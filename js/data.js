@@ -217,7 +217,7 @@ const KULINER = [
     ]
   },
   {
-    nama: "Sate Klathak", foto: "img/kuliner/sate-klathak.jpg", warna: "#e3c58a",
+    nama: "Sate Klathak", foto: "img/kuliner/sateklathak.jpg", warna: "#e3c58a",
     deskripsi: "Sate kambing yang ditusuk jeruji besi, bumbu sederhana garam.",
     detail: "Sate kambing muda yang ditusuk jeruji sepeda dan dibumbui garam saja, lalu dibakar hingga harum. Jeruji besi membantu panas merambat ke dalam daging. Biasanya dimakan dengan kuah gulai atau tongseng.",
     rekomendasi: [
@@ -227,7 +227,7 @@ const KULINER = [
     ]
   },
   {
-    nama: "Kopi Joss", foto: "img/kuliner/kopi-joss.jpg", warna: "#e3c58a",
+    nama: "Kopi Joss", foto: "img/kuliner/kopijoss.jpg", warna: "#e3c58a",
     deskripsi: "Kopi dengan arang membara yang dicelupkan; ikon angkringan Jogja.",
     detail: "Kopi hitam yang dicelupi arang panas hingga berbunyi \"joss\". Banyak yang percaya arang meredakan rasa asam kopi. Cocok dinikmati malam hari sambil duduk lesehan di angkringan.",
     rekomendasi: [
@@ -245,7 +245,7 @@ const KULINER = [
     ]
   },
   {
-    nama: "Es Dawet / Wedang Ronde", foto: "img/kuliner/es-dawet.jpg", warna: "#e3c58a",
+    nama: "Es Dawet / Wedang Ronde", foto: "img/kuliner/esdawet.jpg", warna: "#e3c58a",
     deskripsi: "Minuman dan jajanan tradisional penyegar atau penghangat.",
     detail: "Es dawet berisi cendol, santan, dan gula jawa yang menyegarkan di siang hari. Wedang ronde adalah kuah jahe hangat berisi bola ketan isi kacang, pas untuk malam yang dingin.",
     rekomendasi: [
