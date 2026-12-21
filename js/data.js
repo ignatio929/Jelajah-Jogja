@@ -51,7 +51,7 @@ const DESTINASI = [
     lokasi: "Kota Yogyakarta",
     emoji: "🛍️",
     warna: "#e0a458",
-    foto: "img/destinasi/malioboro.jpg",
+    foto: "img/destinasi/malioboro.jpeg",
     ringkas: "Pusat belanja oleh-oleh, batik, dan kuliner jalanan.",
     deskripsi: "Jalan ikonik Jogja yang ramai sepanjang hari. Cocok untuk berburu batik, kerajinan, dan jajan malam hari.",
     tips: "Bandingkan harga dan tawar dengan sopan; jaga barang bawaan di keramaian."
@@ -87,7 +87,7 @@ const DESTINASI = [
     lokasi: "Sleman",
     emoji: "🌋",
     warna: "#8aa66c",
-    foto: "img/destinasi/merapi.jpg",
+    foto: "img/destinasi/kaliurang.jpg",
     ringkas: "Udara sejuk, pemandangan gunung, dan wisata jeep lava tour.",
     deskripsi: "Kawasan di lereng Gunung Merapi dengan udara sejuk dan beragam aktivitas alam, termasuk tur jeep melewati bekas jalur erupsi.",
     tips: "Cek status aktivitas Merapi dan kondisi cuaca sebelum naik."
@@ -99,7 +99,7 @@ const DESTINASI = [
     lokasi: "Bantul",
     emoji: "🌲",
     warna: "#6f9a6a",
-    foto: "img/destinasi/mangunan.jpg",
+    foto: "img/destinasi/hutanpinus.jpg",
     ringkas: "Hutan pinus teduh dengan spot foto dan pemandangan lembah.",
     deskripsi: "Kawasan hutan pinus yang populer untuk foto dan menikmati kabut pagi. Banyak spot pandang di sekitar Dlingo.",
     tips: "Pagi hari lebih sepi dan udara lebih segar."
