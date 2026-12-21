@@ -208,7 +208,7 @@ const KULINER = [
   },
   {
     nama: "Bakpia Pathok", foto: "img/kuliner/bakpia.jpg", warna: "#e3c58a",
-    deskripsi: "Kue isi kacang hijau atau aneka rasa; oleh-oleh klasik dari Pathuk.",
+    deskripsi: "Kue isi kacang hijau atau aneka rasa, oleh-oleh klasik dari Pathuk.",
     detail: "Kue kecil berkulit lembut berisi kacang hijau, yang kini juga hadir dalam rasa cokelat, keju, dan lainnya. Kampung Pathuk di dekat Malioboro adalah sentra bakpia, dan banyak toko menyediakan versi basah (dibeli hangat) maupun kering.",
     rekomendasi: [
       { nama: "Bakpia Pathok 25", area: "Kawasan Pathuk, dekat Malioboro" },
@@ -228,7 +228,7 @@ const KULINER = [
   },
   {
     nama: "Kopi Joss", foto: "img/kuliner/kopijoss.jpg", warna: "#e3c58a",
-    deskripsi: "Kopi dengan arang membara yang dicelupkan; ikon angkringan Jogja.",
+    deskripsi: "Kopi dengan arang membara yang dicelupkan, ikon angkringan Jogja.",
     detail: "Kopi hitam yang dicelupi arang panas hingga berbunyi \"joss\". Banyak yang percaya arang meredakan rasa asam kopi. Cocok dinikmati malam hari sambil duduk lesehan di angkringan.",
     rekomendasi: [
       { nama: "Angkringan Lik Man", area: "Dekat Stasiun Tugu" },
