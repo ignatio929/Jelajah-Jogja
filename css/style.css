@@ -1,0 +1,231 @@
+:root {
+  --brown: #5b3a29;
+  --gold: #c8932e;
+  --cream: #faf6ef;
+  --ink: #2a211c;
+  --muted: #6e625a;
+  --card: #ffffff;
+  --radius: 14px;
+  --shadow: 0 6px 20px rgba(60, 40, 20, .10);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.6;
+}
+h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; }
+a { color: inherit; }
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: fixed; inset: 0 0 auto 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 5vw;
+  background: rgba(250, 246, 239, .92);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 1px 0 rgba(0,0,0,.06);
+}
+.logo { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; text-decoration: none; color: var(--brown); }
+.logo span { color: var(--gold); }
+.navbar nav { display: flex; gap: 24px; }
+.navbar nav a { text-decoration: none; font-weight: 500; color: var(--muted); transition: color .2s; }
+.navbar nav a:hover { color: var(--brown); }
+.nav-toggle { display: none; background: none; border: 0; font-size: 1.6rem; cursor: pointer; color: var(--brown); }
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 100vh;
+  display: flex; align-items: center;
+  padding: 120px 5vw 60px;
+  color: #fff;
+  background-color: #2a211c;
+  background-image:
+    linear-gradient(90deg, rgba(30,15,8,.82) 0%, rgba(30,15,8,.45) 50%, rgba(30,15,8,.05) 100%),
+    url('../img/TUGU.jpeg');
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  /* Untuk foto asli: ganti url('../img/hero.svg') dengan url('../img/hero.jpg') */
+}
+.hero-content { max-width: 640px; }
+.eyebrow { letter-spacing: .2em; text-transform: uppercase; font-size: .8rem; color: #f3d594; margin-bottom: 14px; }
+.hero h1 { font-size: clamp(2.4rem, 7vw, 4.4rem); margin-bottom: 18px; }
+.lead { font-size: 1.1rem; opacity: .92; margin-bottom: 28px; }
+
+.btn {
+  display: inline-block; border: 0; cursor: pointer;
+  background: var(--gold); color: #fff;
+  padding: 12px 28px; border-radius: 999px;
+  font: 600 1rem 'Inter', sans-serif; text-decoration: none;
+  transition: transform .15s, background .2s;
+}
+.btn:hover { background: #b07f22; transform: translateY(-2px); }
+
+/* ---------- Sections ---------- */
+.section { padding: 80px 5vw; }
+.section.alt { background: #f1e9db; }
+.container { max-width: 1100px; margin: 0 auto; }
+.container.narrow { max-width: 560px; }
+.section h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); color: var(--brown); margin-bottom: 8px; }
+.section-sub { color: var(--muted); margin-bottom: 32px; }
+
+/* ---------- Toolbar ---------- */
+.toolbar { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 28px; }
+.toolbar input[type=search] {
+  flex: 1 1 240px; padding: 12px 18px; border-radius: 999px;
+  border: 1px solid #d9cdb9; font: inherit; background: #fff;
+}
+.toolbar input:focus, form input:focus, form textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  border: 1px solid #d9cdb9; background: #fff; color: var(--muted);
+  padding: 8px 16px; border-radius: 999px; cursor: pointer; font: 500 .9rem 'Inter', sans-serif;
+  transition: all .2s;
+}
+.chip:hover { border-color: var(--gold); }
+.chip.active { background: var(--brown); color: #fff; border-color: var(--brown); }
+
+/* ---------- Cards ---------- */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; }
+.grid-sm { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.card {
+  background: var(--card); border-radius: var(--radius); overflow: hidden;
+  box-shadow: var(--shadow); cursor: pointer;
+  transition: transform .2s, box-shadow .2s;
+  display: flex; flex-direction: column;
+}
+.card:hover, .card:focus-visible { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(60,40,20,.16); outline: none; }
+.card-img {
+  height: 170px; display: flex; align-items: center; justify-content: center;
+  font-size: 3.4rem; background-size: cover; background-position: center;
+}
+.card-body { padding: 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.card-body h3 { font-size: 1.15rem; color: var(--brown); }
+.card-body p { color: var(--muted); font-size: .92rem; }
+.tag {
+  align-self: flex-start; font-size: .72rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase;
+  background: #f6e7c6; color: #8a5f10; padding: 3px 10px; border-radius: 999px;
+}
+.card.static { cursor: default; }
+.card.static:hover { transform: none; box-shadow: var(--shadow); }
+.empty { text-align: center; color: var(--muted); padding: 30px 0; }
+
+/* ---------- Foto destinasi & kuliner ---------- */
+.card-img { position: relative; overflow: hidden; }
+.card-photo {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover; display: block;
+  transition: transform .4s ease;
+}
+.card:hover .card-photo, .card:focus-visible .card-photo { transform: scale(1.06); }
+.card.food .card-img { height: 150px; }
+/* Placeholder bila foto belum tersedia (tanpa emoji) */
+.card-img.no-photo::after {
+  content: attr(data-label);
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  padding: 16px; text-align: center;
+  font: 600 1.1rem 'Playfair Display', serif;
+  color: rgba(255,255,255,.95);
+  background: linear-gradient(to top, rgba(0,0,0,.35), rgba(0,0,0,.05));
+}
+
+/* ---------- Itinerary ---------- */
+.tabs { display: flex; gap: 8px; margin-bottom: 28px; flex-wrap: wrap; }
+.timeline { border-left: 3px solid var(--gold); padding-left: 24px; display: grid; gap: 22px; }
+.day h3 { color: var(--brown); margin-bottom: 8px; font-size: 1.2rem; }
+.day ul { list-style: none; display: grid; gap: 6px; }
+.day li { position: relative; padding-left: 4px; }
+.day li strong { color: var(--gold); font-weight: 600; margin-right: 6px; }
+
+/* ---------- Form ---------- */
+form { display: grid; gap: 16px; }
+form label { display: grid; gap: 6px; font-weight: 500; }
+form input, form textarea {
+  padding: 12px 14px; border: 1px solid #d9cdb9; border-radius: 10px; font: inherit; background: #fff;
+}
+.form-msg { min-height: 1.4em; font-weight: 500; }
+.form-msg.ok { color: #2f7d32; }
+.form-msg.err { color: #b3261e; }
+
+/* ---------- Footer ---------- */
+footer { text-align: center; padding: 28px 5vw; background: var(--ink); color: #cbbfb3; font-size: .85rem; }
+
+/* ---------- Modal ---------- */
+.modal { position: fixed; inset: 0; z-index: 100; background: rgba(20,12,8,.6); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.modal[hidden] { display: none; }
+.modal-box { position: relative; background: #fff; border-radius: var(--radius); max-width: 560px; width: 100%; max-height: 90vh; overflow: auto; }
+.modal-close {
+  position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border-radius: 50%;
+  border: 0; background: rgba(255,255,255,.9); cursor: pointer; font-size: 1rem; z-index: 1;
+}
+.modal .card-img { height: 200px; }
+.modal-content { padding: 22px; display: grid; gap: 12px; }
+.modal-content h3 { font-size: 1.5rem; color: var(--brown); }
+.facts { display: grid; gap: 6px; font-size: .92rem; color: var(--muted); }
+.facts strong { color: var(--ink); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 760px) {
+  .nav-toggle { display: block; }
+  .navbar nav {
+    position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 0;
+    background: var(--cream); box-shadow: 0 8px 16px rgba(0,0,0,.08);
+    max-height: 0; overflow: hidden; transition: max-height .3s;
+  }
+  .navbar nav.open { max-height: 320px; }
+  .navbar nav a { padding: 14px 5vw; border-top: 1px solid rgba(0,0,0,.05); }
+  .section { padding: 60px 5vw; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
+/* ---------- Kontak (ikon sosial) ---------- */
+.contact { text-align: center; }
+.social { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; margin-bottom: 30px; }
+.social-link {
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  text-decoration: none; color: var(--muted); font-size: .85rem; font-weight: 500;
+}
+.social-link svg {
+  width: 62px; height: 62px; padding: 16px; border-radius: 50%;
+  background: #fff; color: var(--brown); box-shadow: var(--shadow);
+  transition: transform .2s, background .2s, color .2s;
+}
+.social-link:hover svg, .social-link:focus-visible svg { transform: translateY(-4px); color: #fff; }
+.social-link.wa:hover svg, .social-link.wa:focus-visible svg { background: #25d366; }
+.social-link.tt:hover svg, .social-link.tt:focus-visible svg { background: #111; }
+.social-link.ig:hover svg, .social-link.ig:focus-visible svg { background: linear-gradient(135deg, #feda75, #d62976 55%, #4f5bd5); }
+.social-link.yt:hover svg, .social-link.yt:focus-visible svg { background: #ff0000; }
+.social-link:focus-visible { outline: none; }
+.contact-info { display: grid; gap: 10px; justify-items: center; }
+.contact-info p { display: flex; align-items: center; gap: 10px; font-weight: 500; }
+.contact-info svg { width: 20px; height: 20px; color: var(--gold); flex: none; }
+.contact-info a { text-decoration: none; }
+.contact-info a:hover { color: var(--gold); text-decoration: underline; }
+
+/* ---------- Kuliner: detail & rekomendasi ---------- */
+.card.food .more { margin-top: auto; font-size: .82rem; font-weight: 600; color: var(--gold); }
+.rec-title { font: 600 1rem 'Inter', sans-serif; color: var(--brown); margin-top: 4px; }
+.rec-list { list-style: none; display: grid; gap: 8px; }
+.rec-list li {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 14px; border-radius: 10px; background: #faf6ef; border: 1px solid #eadfca;
+}
+.rec-list strong { display: block; color: var(--ink); font-size: .95rem; }
+.rec-list span { display: block; color: var(--muted); font-size: .82rem; }
+.rec-list a {
+  flex: none; text-decoration: none; font-size: .82rem; font-weight: 600;
+  color: #fff; background: var(--gold); padding: 6px 14px; border-radius: 999px;
+}
+.rec-list a:hover { background: #b07f22; }
+.rec-note { font-size: .78rem; color: var(--muted); }
