@@ -51,7 +51,7 @@ const DESTINASI = [
     lokasi: "Kota Yogyakarta",
     emoji: "🛍️",
     warna: "#e0a458",
-    foto: "img/destinasi/malioboro.jpeg",
+    foto: "img/destinasi/malioboro.jpg",
     ringkas: "Pusat belanja oleh-oleh, batik, dan kuliner jalanan.",
     deskripsi: "Jalan ikonik Jogja yang ramai sepanjang hari. Cocok untuk berburu batik, kerajinan, dan jajan malam hari.",
     tips: "Bandingkan harga dan tawar dengan sopan; jaga barang bawaan di keramaian."
@@ -87,7 +87,7 @@ const DESTINASI = [
     lokasi: "Sleman",
     emoji: "🌋",
     warna: "#8aa66c",
-    foto: "img/destinasi/kaliurang.jpg",
+    foto: "img/destinasi/merapi.jpg",
     ringkas: "Udara sejuk, pemandangan gunung, dan wisata jeep lava tour.",
     deskripsi: "Kawasan di lereng Gunung Merapi dengan udara sejuk dan beragam aktivitas alam, termasuk tur jeep melewati bekas jalur erupsi.",
     tips: "Cek status aktivitas Merapi dan kondisi cuaca sebelum naik."
@@ -99,7 +99,7 @@ const DESTINASI = [
     lokasi: "Bantul",
     emoji: "🌲",
     warna: "#6f9a6a",
-    foto: "img/destinasi/hutanpinus.jpg",
+    foto: "img/destinasi/mangunan.jpg",
     ringkas: "Hutan pinus teduh dengan spot foto dan pemandangan lembah.",
     deskripsi: "Kawasan hutan pinus yang populer untuk foto dan menikmati kabut pagi. Banyak spot pandang di sekitar Dlingo.",
     tips: "Pagi hari lebih sepi dan udara lebih segar."
@@ -115,6 +115,83 @@ const DESTINASI = [
     ringkas: "Museum budaya Jawa dengan koleksi batik dan kisah keluarga kerajaan.",
     deskripsi: "Museum privat yang memamerkan budaya Jawa, termasuk batik dan kisah kerajaan, dengan kunjungan berpemandu.",
     tips: "Biasanya perlu reservasi/antre, cek ketentuan terbaru sebelum datang."
+  },
+  {
+    id: "obelix",
+    nama: "Obelix Hills",
+    kategori: "Alam",
+    lokasi: "Prambanan, Sleman",
+    warna: "#d99a5b",
+    foto: "img/destinasi/obelix.jpg",
+    ringkas: "Wisata bukit dengan pemandangan lembah dan sunset yang populer untuk foto.",
+    deskripsi: "Destinasi di perbukitan kawasan Prambanan yang terkenal dengan panorama lembah dan matahari terbenam. Tersedia banyak spot foto dan tempat bersantai, jadi cocok untuk dikunjungi sore hari.",
+    tips: "Datang menjelang sore untuk sunset, tetapi hindari akhir pekan jika tidak suka ramai."
+  },
+  {
+    id: "breksi",
+    nama: "Tebing Breksi",
+    kategori: "Alam",
+    lokasi: "Prambanan, Sleman",
+    warna: "#c9b08a",
+    foto: "img/destinasi/breksi.jpg",
+    ringkas: "Bekas tambang batu kapur yang dipahat menjadi tebing berukir dengan pemandangan kota.",
+    deskripsi: "Bekas area penambangan batu breksi yang kini menjadi tempat wisata dengan dinding tebing berukir, area duduk bertingkat, dan pemandangan perbukitan serta lampu kota dari atas. Letaknya tidak jauh dari Candi Prambanan sehingga mudah digabung dalam satu rute.",
+    tips: "Pakai alas kaki yang nyaman karena banyak anak tangga dan permukaan batu."
+  },
+  {
+    id: "beringharjo",
+    nama: "Pasar Beringharjo",
+    kategori: "Belanja",
+    lokasi: "Kota Yogyakarta (ujung selatan Malioboro)",
+    warna: "#b9774e",
+    foto: "img/destinasi/beringharjo.jpg",
+    ringkas: "Pasar tradisional legendaris untuk batik, jajanan pasar, dan oleh-oleh khas Jogja.",
+    deskripsi: "Pasar tradisional yang sudah ada sejak masa Kesultanan dan letaknya berdekatan dengan Malioboro. Cocok untuk berburu batik, pakaian, kerajinan, rempah, hingga jajanan pasar dengan harga yang bisa ditawar.",
+    tips: "Tawar dengan sopan, dan datang pagi hari agar lebih leluasa memilih."
+  },
+  {
+    id: "drini",
+    nama: "Pantai Drini",
+    kategori: "Pantai",
+    lokasi: "Tanjungsari, Gunungkidul",
+    warna: "#6fb3c4",
+    foto: "img/destinasi/drini.jpg",
+    ringkas: "Pantai berpasir putih dengan pulau karang kecil yang bisa didekati saat air surut.",
+    deskripsi: "Pantai di Gunungkidul dengan pasir putih dan sebuah pulau karang kecil di tepinya. Pemandangannya cocok untuk foto dan bersantai, dan lokasinya berdekatan dengan pantai-pantai lain di kawasan Tanjungsari.",
+    tips: "Perhatikan jadwal pasang surut dan patuhi rambu karena ombak pantai selatan kuat."
+  },
+  {
+    id: "krakal",
+    nama: "Pantai Krakal",
+    kategori: "Pantai",
+    lokasi: "Tanjungsari, Gunungkidul",
+    warna: "#7cc3d1",
+    foto: "img/destinasi/krakal.jpg",
+    ringkas: "Pantai pasir putih yang luas dengan ombak besar dan banyak warung seafood.",
+    deskripsi: "Pantai luas berpasir putih di Gunungkidul yang cocok untuk jalan santai, menikmati ombak dari tepi, dan makan seafood di warung sekitar. Letaknya satu jalur dengan beberapa pantai lain sehingga mudah dikunjungi sekaligus.",
+    tips: "Hindari berenang di area berombak besar dan ikuti arahan petugas pantai."
+  },
+  {
+    id: "depok",
+    nama: "Pantai Depok",
+    kategori: "Pantai",
+    lokasi: "Kretek, Bantul",
+    warna: "#6a9fb5",
+    foto: "img/destinasi/depok.jpg",
+    ringkas: "Pantai nelayan di Bantul yang terkenal dengan pasar ikan dan seafood segar.",
+    deskripsi: "Pantai di Bantul dekat Parangtritis yang dikenal sebagai tempat nelayan mendaratkan hasil tangkapan. Pengunjung bisa membeli ikan segar dan memilih langsung untuk dimasak di warung sekitar.",
+    tips: "Tanyakan dan sepakati harga ikan serta biaya masak sebelum memesan."
+  },
+  {
+    id: "kukup",
+    nama: "Pantai Kukup",
+    kategori: "Pantai",
+    lokasi: "Tanjungsari, Gunungkidul",
+    warna: "#7fbfcc",
+    foto: "img/destinasi/kukup.jpg",
+    ringkas: "Pantai dengan bukit karang dan pulau kecil yang bisa dijelajahi saat air surut.",
+    deskripsi: "Pantai di Gunungkidul dengan formasi batu karang dan pulau kecil yang dapat dicapai lewat jalur karang. Saat air surut, pengunjung bisa melihat genangan air di sela karang dan menikmati suasana pantai yang lebih tenang.",
+    tips: "Gunakan sandal anti licin saat berjalan di karang, dan jangan menunggu air pasang."
   }
 ];
 
@@ -140,7 +217,7 @@ const KULINER = [
     ]
   },
   {
-    nama: "Sate Klathak", foto: "img/kuliner/sateklathak.jpg", warna: "#e3c58a",
+    nama: "Sate Klathak", foto: "img/kuliner/sate-klathak.jpg", warna: "#e3c58a",
     deskripsi: "Sate kambing yang ditusuk jeruji besi, bumbu sederhana garam.",
     detail: "Sate kambing muda yang ditusuk jeruji sepeda dan dibumbui garam saja, lalu dibakar hingga harum. Jeruji besi membantu panas merambat ke dalam daging. Biasanya dimakan dengan kuah gulai atau tongseng.",
     rekomendasi: [
@@ -150,7 +227,7 @@ const KULINER = [
     ]
   },
   {
-    nama: "Kopi Joss", foto: "img/kuliner/kopijoss.jpg", warna: "#e3c58a",
+    nama: "Kopi Joss", foto: "img/kuliner/kopi-joss.jpg", warna: "#e3c58a",
     deskripsi: "Kopi dengan arang membara yang dicelupkan; ikon angkringan Jogja.",
     detail: "Kopi hitam yang dicelupi arang panas hingga berbunyi \"joss\". Banyak yang percaya arang meredakan rasa asam kopi. Cocok dinikmati malam hari sambil duduk lesehan di angkringan.",
     rekomendasi: [
@@ -168,7 +245,7 @@ const KULINER = [
     ]
   },
   {
-    nama: "Es Dawet / Wedang Ronde", foto: "img/kuliner/esdawet.jpg", warna: "#e3c58a",
+    nama: "Es Dawet / Wedang Ronde", foto: "img/kuliner/es-dawet.jpg", warna: "#e3c58a",
     deskripsi: "Minuman dan jajanan tradisional penyegar atau penghangat.",
     detail: "Es dawet berisi cendol, santan, dan gula jawa yang menyegarkan di siang hari. Wedang ronde adalah kuah jahe hangat berisi bola ketan isi kacang, pas untuk malam yang dingin.",
     rekomendasi: [
